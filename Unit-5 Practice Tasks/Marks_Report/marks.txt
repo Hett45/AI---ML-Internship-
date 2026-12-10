@@ -1,0 +1,7 @@
+Riya,88
+Aarav,72
+Om,95
+
+Mira,39
+Kabir,54
+Invalid Record

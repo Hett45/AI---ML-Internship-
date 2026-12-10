@@ -1,0 +1,14 @@
+{
+  "placement_status": "68.8% of 215 students were placed; this is the sample base rate.",
+  "gender": "Observed placement rates: F: 63.2% (n=76); M: 71.9% (n=139). Group sizes differ; this is not a causal effect.",
+  "workex": "Observed placement rates: No: 59.6% (n=141); Yes: 86.5% (n=74). Group sizes differ; this is not a causal effect.",
+  "degree_t": "Observed placement rates: Comm&Mgmt: 70.3% (n=145); Others: 45.5% (n=11); Sci&Tech: 69.5% (n=59). Group sizes differ; this is not a causal effect.",
+  "specialisation": "Observed placement rates: Mkt&Fin: 79.2% (n=120); Mkt&HR: 55.8% (n=95). Group sizes differ; this is not a causal effect.",
+  "ssc_p": "Mean ssc_p: placed 71.7%, not placed 57.5%. Distributions overlap; association does not establish causation.",
+  "hsc_p": "Mean hsc_p: placed 69.9%, not placed 58.4%. Distributions overlap; association does not establish causation.",
+  "degree_p": "Mean degree_p: placed 68.7%, not placed 61.1%. Distributions overlap; association does not establish causation.",
+  "etest_p": "Mean etest_p: placed 73.2%, not placed 69.6%. Distributions overlap; association does not establish causation.",
+  "mba_p": "Mean mba_p: placed 62.6%, not placed 61.6%. Distributions overlap; association does not establish causation.",
+  "salary": "Median salary 265,000; mean 288,655; range 200,000\u2013940,000. The high upper tail can influence squared-error models. Currency and pay period are not encoded in the CSV.",
+  "correlation": "Strongest academic association with placement: ssc_p (r=0.608). Employability-test association: r=0.128. Largest numeric salary association: etest_p (r=0.178), among placed students only. Salary/placement correlation is undefined because observed salary rows are all placed."
+}

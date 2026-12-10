@@ -1,0 +1,48 @@
+HEAD
+   sl_no gender  ssc_p    ssc_b  hsc_p    hsc_b     hsc_s  degree_p   degree_t workex  etest_p specialisation  mba_p      status    salary
+0      1      M  67.00   Others  91.00   Others  Commerce     58.00   Sci&Tech     No     55.0         Mkt&HR  58.80      Placed  270000.0
+1      2      M  79.33  Central  78.33   Others   Science     77.48   Sci&Tech    Yes     86.5        Mkt&Fin  66.28      Placed  200000.0
+2      3      M  65.00  Central  68.00  Central      Arts     64.00  Comm&Mgmt     No     75.0        Mkt&Fin  57.80      Placed  250000.0
+3      4      M  56.00  Central  52.00  Central   Science     52.00   Sci&Tech     No     66.0         Mkt&HR  59.43  Not Placed       NaN
+4      5      M  85.80  Central  73.60  Central  Commerce     73.30  Comm&Mgmt     No     96.8        Mkt&Fin  55.50      Placed  425000.0
+TAIL
+     sl_no gender  ssc_p    ssc_b  hsc_p   hsc_b     hsc_s  degree_p   degree_t workex  etest_p specialisation  mba_p      status    salary
+210    211      M   80.6   Others   82.0  Others  Commerce      77.6  Comm&Mgmt     No     91.0        Mkt&Fin  74.49      Placed  400000.0
+211    212      M   58.0   Others   60.0  Others   Science      72.0   Sci&Tech     No     74.0        Mkt&Fin  53.62      Placed  275000.0
+212    213      M   67.0   Others   67.0  Others  Commerce      73.0  Comm&Mgmt    Yes     59.0        Mkt&Fin  69.72      Placed  295000.0
+213    214      F   74.0   Others   66.0  Others  Commerce      58.0  Comm&Mgmt     No     70.0         Mkt&HR  60.23      Placed  204000.0
+214    215      M   62.0  Central   58.0  Others   Science      53.0  Comm&Mgmt     No     89.0         Mkt&HR  60.22  Not Placed       NaN
+<class 'pandas.DataFrame'>
+RangeIndex: 215 entries, 0 to 214
+Data columns (total 15 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   sl_no           215 non-null    int64  
+ 1   gender          215 non-null    str    
+ 2   ssc_p           215 non-null    float64
+ 3   ssc_b           215 non-null    str    
+ 4   hsc_p           215 non-null    float64
+ 5   hsc_b           215 non-null    str    
+ 6   hsc_s           215 non-null    str    
+ 7   degree_p        215 non-null    float64
+ 8   degree_t        215 non-null    str    
+ 9   workex          215 non-null    str    
+ 10  etest_p         215 non-null    float64
+ 11  specialisation  215 non-null    str    
+ 12  mba_p           215 non-null    float64
+ 13  status          215 non-null    str    
+ 14  salary          148 non-null    float64
+dtypes: float64(6), int64(1), str(8)
+memory usage: 35.0 KB
+             sl_no gender       ssc_p    ssc_b       hsc_p   hsc_b     hsc_s    degree_p   degree_t workex     etest_p specialisation       mba_p  status         salary
+count   215.000000    215  215.000000      215  215.000000     215       215  215.000000        215    215  215.000000            215  215.000000     215     148.000000
+unique         NaN      2         NaN        2         NaN       2         3         NaN          3      2         NaN              2         NaN       2            NaN
+top            NaN      M         NaN  Central         NaN  Others  Commerce         NaN  Comm&Mgmt     No         NaN        Mkt&Fin         NaN  Placed            NaN
+freq           NaN    139         NaN      116         NaN     131       113         NaN        145    141         NaN            120         NaN     148            NaN
+mean    108.000000    NaN   67.303395      NaN   66.333163     NaN       NaN   66.370186        NaN    NaN   72.100558            NaN   62.278186     NaN  288655.405405
+std      62.209324    NaN   10.827205      NaN   10.897509     NaN       NaN    7.358743        NaN    NaN   13.275956            NaN    5.833385     NaN   93457.452420
+min       1.000000    NaN   40.890000      NaN   37.000000     NaN       NaN   50.000000        NaN    NaN   50.000000            NaN   51.210000     NaN  200000.000000
+25%      54.500000    NaN   60.600000      NaN   60.900000     NaN       NaN   61.000000        NaN    NaN   60.000000            NaN   57.945000     NaN  240000.000000
+50%     108.000000    NaN   67.000000      NaN   65.000000     NaN       NaN   66.000000        NaN    NaN   71.000000            NaN   62.000000     NaN  265000.000000
+75%     161.500000    NaN   75.700000      NaN   73.000000     NaN       NaN   72.000000        NaN    NaN   83.500000            NaN   66.255000     NaN  300000.000000
+max     215.000000    NaN   89.400000      NaN   97.700000     NaN       NaN   91.000000        NaN    NaN   98.000000            NaN   77.890000     NaN  940000.000000

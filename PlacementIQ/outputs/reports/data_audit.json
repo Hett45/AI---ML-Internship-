@@ -1,0 +1,100 @@
+{
+  "shape": [
+    215,
+    15
+  ],
+  "columns": [
+    "sl_no",
+    "gender",
+    "ssc_p",
+    "ssc_b",
+    "hsc_p",
+    "hsc_b",
+    "hsc_s",
+    "degree_p",
+    "degree_t",
+    "workex",
+    "etest_p",
+    "specialisation",
+    "mba_p",
+    "status",
+    "salary"
+  ],
+  "dtypes": {
+    "sl_no": "int64",
+    "gender": "str",
+    "ssc_p": "float64",
+    "ssc_b": "str",
+    "hsc_p": "float64",
+    "hsc_b": "str",
+    "hsc_s": "str",
+    "degree_p": "float64",
+    "degree_t": "str",
+    "workex": "str",
+    "etest_p": "float64",
+    "specialisation": "str",
+    "mba_p": "float64",
+    "status": "str",
+    "salary": "float64"
+  },
+  "missing": {
+    "sl_no": 0,
+    "gender": 0,
+    "ssc_p": 0,
+    "ssc_b": 0,
+    "hsc_p": 0,
+    "hsc_b": 0,
+    "hsc_s": 0,
+    "degree_p": 0,
+    "degree_t": 0,
+    "workex": 0,
+    "etest_p": 0,
+    "specialisation": 0,
+    "mba_p": 0,
+    "status": 0,
+    "salary": 67
+  },
+  "duplicate_rows": 0,
+  "categories": {
+    "ssc_b": [
+      "Others",
+      "Central"
+    ],
+    "hsc_b": [
+      "Others",
+      "Central"
+    ],
+    "hsc_s": [
+      "Commerce",
+      "Science",
+      "Arts"
+    ],
+    "degree_t": [
+      "Sci&Tech",
+      "Comm&Mgmt",
+      "Others"
+    ],
+    "workex": [
+      "No",
+      "Yes"
+    ],
+    "specialisation": [
+      "Mkt&HR",
+      "Mkt&Fin"
+    ],
+    "gender": [
+      "M",
+      "F"
+    ],
+    "status": [
+      "Placed",
+      "Not Placed"
+    ]
+  },
+  "class_balance": {
+    "Placed": 148,
+    "Not Placed": 67
+  },
+  "info": "<class 'pandas.DataFrame'>\nRangeIndex: 215 entries, 0 to 214\nData columns (total 15 columns):\n #   Column          Non-Null Count  Dtype  \n---  ------          --------------  -----  \n 0   sl_no           215 non-null    int64  \n 1   gender          215 non-null    str    \n 2   ssc_p           215 non-null    float64\n 3   ssc_b           215 non-null    str    \n 4   hsc_p           215 non-null    float64\n 5   hsc_b           215 non-null    str    \n 6   hsc_s           215 non-null    str    \n 7   degree_p        215 non-null    float64\n 8   degree_t        215 non-null    str    \n 9   workex          215 non-null    str    \n 10  etest_p         215 non-null    float64\n 11  specialisation  215 non-null    str    \n 12  mba_p           215 non-null    float64\n 13  status          215 non-null    str    \n 14  salary          148 non-null    float64\ndtypes: float64(6), int64(1), str(8)\nmemory usage: 35.0 KB\n",
+  "suspicious_values": "Percentages within 0\u2013100; observed salaries positive. High salary values retained as plausible observations, not automatically deleted."
+}
